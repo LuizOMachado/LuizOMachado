@@ -35,7 +35,7 @@ Ferramenta de linha de comando que automatiza a busca de livros no Skoob, extrai
 ### Base Acadêmica & Evolução
 
 Além dos projetos principais, mantenho repositórios que documentam minha evolução na programação e fundamentos de computação:
-* **[ChatBot](https://github.com/LuizOMachado):** Meu primeiro projeto prático, desenvolvido durante uma imersão da Alura.
+* **[ChatBot](https://github.com/LuizOMachado/ChatBot):** Meu primeiro projeto prático, desenvolvido durante uma imersão da Alura.
 * **Projetos Fatec Rio Claro ([ProjetoAPI](https://github.com/LuizOMachado/ProjetoAPI), [Projeto-Cantina-Fatec](https://github.com/LuizOMachado/Projeto-Cantina-Fatec), [SistemaDePlaylist](https://github.com/LuizOMachado/SistemaDePlaylist), [AtividadeLGPD](https://github.com/LuizOMachado/AtividadeLGPD)):** Implementações focadas em lógica de programação, consumo/criação de APIs, estruturação de sistemas e boas práticas de proteção de dados (LGPD).
 
 ---
