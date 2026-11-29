@@ -8,7 +8,7 @@ Estudante de Tecnologia na **Fatec Rio Claro**, com foco em **Machine Learning**
 
 - **Objetivo:** Estágio em Machine Learning, Ciência de Dados ou Desenvolvimento Back-end com Python
 - **Machine Learning:** Experiência prática com algoritmos supervisionados (**Árvore de Decisão, Random Forest, Naive Bayes, Regressão Logística e SVM**) e processamento de áudio com **TensorFlow** e **Librosa**
-- **Engenharia & Dados:** Desenvolvimento de aplicações modulares em Python, persistência com **SQLite**, integração de sistemas e coleta automatizada de dados (*Web Scraping*)
+- **Engenharia & Dados:** Desenvolvimento de aplicações modulares e APIs em Python, persistência com **SQLite**, integração de sistemas e coleta automatizada de dados (*Web Scraping*)
 - **Contato:** **[LinkedIn](https://www.linkedin.com/in/luiz-ot%C3%A1vio-machado-4048b4383)**
 
 ---
@@ -17,7 +17,7 @@ Estudante de Tecnologia na **Fatec Rio Claro**, com foco em **Machine Learning**
 
 #### 1. [IdentificadorSom](https://github.com/LuizOMachado/IdentificadorSom) — Classificador de Sons com IA
 Sistema colaborativo desenvolvido como projeto semestral na Fatec para classificar diferentes tipos de áudio (como sons de animais e instrumentos musicais) utilizando aprendizado de máquina e integração com sensores IoT.
-* **Minha atuação:** Atuei de forma transversal no time — desenvolvi a primeira versão do *front-end* para validar e alinhar a ideia com o grupo, escrevi a versão inicial do *back-end* dando suporte contínuo nas melhorias do código e trabalhei na integração dos dispositivos IoT com o sistema.
+* **Minha atuação:** Desenvolvi a versão inicial do *back-end*, dei suporte contínuo nas melhorias e evolução do código e trabalhei na integração dos dispositivos IoT com o sistema de classificação.
 * **Tecnologias:** `Python` `TensorFlow` `Librosa` `Machine Learning` `IoT`
 
 #### 2. [Oria (`App-financeiro`)](https://github.com/LuizOMachado/App-financeiro) — Controle Financeiro Multiplataforma
@@ -48,6 +48,12 @@ Além dos projetos principais, mantenho repositórios que documentam minha evolu
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="45" alt="TensorFlow" title="TensorFlow" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="45" alt="Scikit-Learn" title="Scikit-Learn" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="45" alt="NumPy" title="NumPy" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="45" alt="Pandas" title="Pandas" />
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="45" alt="FastAPI" title="FastAPI" />
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="45" alt="SQLite" title="SQLite" />
   &nbsp;&nbsp;
