@@ -1,6 +1,6 @@
 # Olá, eu sou o Luiz Otávio Machado
 
-Estudante de Tecnologia na **Fatec Rio Claro**, com foco em **Machine Learning**, **Análise de Dados** e **Desenvolvimento Python**. Busco oportunidade de **estágio** onde eu possa aplicar modelos preditivos, processamento de dados e engenharia de software para resolver problemas reais.
+Estudante de **Tecnologia em Inteligência Artificial** na **Fatec Rio Claro**, com foco em **Machine Learning**, **Análise de Dados** e **Desenvolvimento Python**. Busco oportunidade de **estágio** onde eu possa aplicar modelos preditivos, processamento de dados e engenharia de software para resolver problemas reais.
 
 ---
 
